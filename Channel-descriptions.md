@@ -1,1 +1,0 @@
-TODO: Outline purposes for main channels/types of channels
