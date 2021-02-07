@@ -4,6 +4,6 @@
 
 The community's goal is fostering connection, by gathering in a silent video chat "coworking space" while working separately--but together--on whatever needs doing, job-related or otherwise, with the comfort of feeling others nearby. Working amongst peers can also provide a sense of perceived accountability, promoting more effective work.
 
-Spending time "around" others is inherently social, too, so in addition to a workplace, No Masters is also a virtual water cooler and after-work spot (BYOB🍻). [[Additional support|Channel descriptions]] for gathering and sharing let everyone socialize during break time or off hours, as much or as little as they like. Or even while meaning to get productive work done. We won't tell. Make some new friends! 🙌
+Spending time "around" others is inherently social, too, so in addition to a workplace, No Masters is also a virtual water cooler and after-work spot (BYOB🍻). Additional resources for gathering and sharing let everyone socialize during break time or off hours, as much or as little as they like. Or even while meaning to get productive work done. We won't tell. Make some new friends! 🙌 A little bit of care and support go a long way: may you find it here.
 
-A little bit of care and support go a long way: may you find it here.
+Please review the [[channel descriptions|Channels]] to get a feel for for how things are organized.
