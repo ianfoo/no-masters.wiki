@@ -16,10 +16,14 @@ The primary channels are documented here.
 
 We might need a more specific rule for what works well, but at this point we're playing it by ear and trusting those who are invited into the community.
 
+## #oh-hi
+
+**#oh-hi** is where new members will be announced and likely initially greeted. It's also a spot where introductions can be written, either by the new member, or maybe by the person who invited them. Or both! This channel should be kept low traffic, though: it is not intended to be a discussion channel. After an initial greeting, conversations should be taken to another channel. In support of this, this channel is rate limited, and you will have to wait a period of time between posting messages.
+
 ## #break-time and #friendly-banter
 
 **#break-time** and **#friendly-banter** are the main fully-social complement to **#shhhh** and **#silent-subterfuge**. **#break-time** can host coordinated breaks throughout the day, or after hours gatherings. **#friendly-banter** is the text channel companion for this, and also just a general chat channel in its own right. A spammy flood of mostly shitposts is fine here.
 
-## #oh-hi
+## Other channels
 
-**#oh-hi** is where new members will be announced and likely initially greeted. It's also a spot where introductions can be written, either by the new member, or maybe by the person who invited them. Or both! This channel should be kept low traffic, though: it is not intended to be a discussion channel. After an initial greeting, conversations should be taken to another channel. In support of this, this channel is rate limited, and you will have to wait a period of time between posting messages.
+More specialized channels are added whimsically to provide an area for (semi) focused chatter. Make suggestions if there's something you think deserves a dedicated area. We will do our best to balance serving specific interests against channel overload.
